@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulário de cadastro de voluntários e doadores.">
+  <title>Instituto Ponte Viva — Cadastro</title>
+  <style>
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+  .skip:focus{position:static;width:auto;height:auto;padding:8px;background:#000;color:#fff;}
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#conteudo" class="skip">Pular para conteúdo principal</a>
+  <header role="banner">
+  <div class="container">
+    <div class="logo-wrap">
+      <img src="imagens/logo.svg" alt="Logotipo do Instituto Ponte Viva" width="120" height="120">
+    </div>
+    <nav aria-label="Navegação principal" class="navbar">
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+  <label for="menu-toggle" class="hamburger" aria-hidden="true"><span></span></label>
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li>
+      <a href="projetos.html">Projetos</a>
+      <ul id="submenu-projetos">
+        <li><a href="projetos.html#proj-educacao">Educação</a></li>
+        <li><a href="projetos.html#proj-saude">Saúde</a></li>
+        <li><a href="projetos.html#proj-emprego">Empregabilidade</a></li>
+      </ul>
+    </li>
+    <li><a href="cadastro.html">Cadastro</a></li>
+  </ul>
+</nav>
+  </div>
+</header>
+
+  <main id="conteudo" class="container" tabindex="-1">
+    <h1>Cadastro</h1>
+    <p>Preencha o formulário abaixo para cadastrar-se como <strong>voluntário(a)</strong> ou <strong>doador(a)</strong>.</p>
+
+    <form id="cadastroForm" action="#" method="post" novalidate aria-describedby="ajuda-formulario">
+      <!-- Agrupamento de dados pessoais -->
+      <fieldset>
+        <legend>Dados Pessoais</legend>
+
+        <div>
+          <label for="nome">Nome Completo</label>
+          <input id="nome" name="nome" type="text" minlength="3" required placeholder="Seu nome completo" autocomplete="name">
+        </div>
+
+        <div>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required placeholder="seuemail@exemplo.com" autocomplete="email" inputmode="email">
+        </div>
+
+        <div>
+          <label for="cpf">CPF</label>
+          <!-- Máscara via pattern: 000.000.000-00 -->
+          <input id="cpf" name="cpf" type="text" required
+                 placeholder="000.000.000-00"
+                 inputmode="numeric"
+                 pattern="\d{3}\.\d{3}\.\d{3}-\d{2}"
+                 title="Use o formato 000.000.000-00">
+        </div>
+
+        <div>
+          <label for="telefone">Telefone</label>
+          <!-- Máscara via pattern: (00) 00000-0000 -->
+          <input id="telefone" name="telefone" type="tel" required
+                 placeholder="(00) 00000-0000"
+                 inputmode="numeric"
+                 pattern="\(\d{2}\)\s?\d{5}-\d{4}"
+                 title="Use o formato (00) 00000-0000">
+        </div>
+
+        <div>
+          <label for="nascimento">Data de Nascimento</label>
+          <input id="nascimento" name="nascimento" type="date" required>
+        </div>
+      </fieldset>
+
+      <!-- Agrupamento de endereço -->
+      <fieldset>
+        <legend>Endereço</legend>
+
+        <div>
+          <label for="endereco">Endereço</label>
+          <input id="endereco" name="endereco" type="text" required placeholder="Rua, número, complemento" autocomplete="address-line1">
+        </div>
+
+        <div>
+          <label for="cep">CEP</label>
+          <!-- Máscara via pattern: 00000-000 -->
+          <input id="cep" name="cep" type="text" required
+                 placeholder="00000-000"
+                 inputmode="numeric"
+                 pattern="\d{5}-\d{3}"
+                 title="Use o formato 00000-000" autocomplete="postal-code">
+        </div>
+
+        <div>
+          <label for="cidade">Cidade</label>
+          <input id="cidade" name="cidade" type="text" required placeholder="Sua cidade" autocomplete="address-level2">
+        </div>
+
+        <div>
+          <label for="estado">Estado</label>
+          <select id="estado" name="estado" required autocomplete="address-level1">
+            <option value="" selected disabled>Selecione</option>
+            <option>AC</option><option>AL</option><option>AP</option><option>AM</option>
+            <option>BA</option><option>CE</option><option>DF</option><option>ES</option>
+            <option>GO</option><option>MA</option><option>MT</option><option>MS</option>
+            <option>MG</option><option>PA</option><option>PB</option><option>PR</option>
+            <option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+            <option>RS</option><option>RO</option><option>RR</option><option>SC</option>
+            <option>SP</option><option>SE</option><option>TO</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- Preferências e consentimento -->
+      <fieldset>
+        <legend>Preferências</legend>
+  <div class="choice-group" role="radiogroup" aria-label="Tipo de cadastro">
+    <label class="radio">
+      <input type="radio" name="tipoCadastro" id="tipo-voluntario" value="voluntario" required>
+      <span>Voluntário(a)</span>
+    </label>
+
+    <label class="radio">
+      <input type="radio" name="tipoCadastro" id="tipo-doador" value="doador">
+      <span>Doador(a)</span>
+    </label>
+  </div>
+</fieldset>
+<div class="form-actions">
+  <button type="submit" id="btn-enviar" class="btn btn-primary">Enviar Cadastro</button>
+  <button type="reset" class="btn btn-secondary">Limpar</button>
+</div>
+    </form>
+
+    <section aria-labelledby="ilustracao-cadastro">
+      <h2 id="ilustracao-cadastro">Por que se cadastrar?</h2>
+      
+      <figure class="signup-hero">
+        <picture>
+          <source srcset="imagens/cadastro_hero_v21.webp" type="image/webp">
+          <source srcset="imagens/cadastro_hero_v21.png" type="image/png">
+          <img src="imagens/cadastro_hero_v21.png"
+               alt="Pessoas se cadastrando online em uma ONG usando computador e celular"
+               loading="lazy" width="1200" height="600">
+        </picture>
+      </figure>
+<div class="signup-explainer">
+        <p><strong>Cadastre-se e faça parte da mudança!</strong></p>
+        <p>Ao criar seu cadastro, você entra para uma rede de pessoas que acreditam no impacto social.
+        Com uma conta, é possível <strong>acompanhar projetos</strong>, <strong>registrar horas de voluntariado</strong>,
+        <strong>doar com segurança</strong> e <strong>receber atualizações sobre novas ações</strong>.</p>
+        <p>O cadastro é rápido, gratuito e abre portas para quem deseja <strong>transformar vidas</strong> — inclusive a sua.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+  <div class=\"container\">
+    <p>&copy; <time datetime="2025">2025</time> Instituto Ponte Viva — Cadastro Seguro.</p>
+    </div>
+</footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+
+@media (max-width: 1200px){ .container{padding: var(--space-2)} }
+@media (max-width: 992px){ .grid{gap: var(--space-1)} }
+@media (max-width: 768px){
+  .navbar .hamburger{display:flex}
+  .navbar ul{display:none; position:absolute; left:0; top:52px; flex-direction:column; gap:0; background:#fff; color:#fff; width:100vw; transform: translateX(-16px); padding:8px 16px; box-shadow: var(--shadow-md)}
+  .navbar ul a{color:var(--color-neutral-900)}
+  .menu-toggle:checked ~ ul{display:flex}
+  .navbar li ul{position:static; box-shadow:none; border:none; padding:0}
+  .navbar li:hover > ul{display:flex; flex-direction:column}
+}
+@media (max-width: 576px){ h1{font-size:1.5rem} h2{font-size:1.25rem} }
+@media (max-width: 400px){ .btn{width:100%; justify-content:center} }

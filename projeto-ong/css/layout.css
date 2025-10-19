@@ -1,0 +1,39 @@
+
+.grid{display:grid; grid-template-columns:repeat(12,1fr); gap:var(--space-2)}
+.col-1{grid-column:span 1}.col-2{grid-column:span 2}.col-3{grid-column:span 3}.col-4{grid-column:span 4}.col-5{grid-column:span 5}.col-6{grid-column:span 6}
+.col-7{grid-column:span 7}.col-8{grid-column:span 8}.col-9{grid-column:span 9}.col-10{grid-column:span 10}.col-11{grid-column:span 11}.col-12{grid-column:span 12}
+
+body > header{background:var(--color-primary); color:#fff}
+body > header .container{display:flex; align-items:center; justify-content:space-between; gap:var(--space-2)}
+.logo-wrap{display:flex; align-items:center; gap:var(--space-2)}
+
+.menu-toggle{display:none}
+.navbar{position:relative}
+.navbar .hamburger{display:none; width:40px; height:40px; border-radius:8px; cursor:pointer; align-items:center; justify-content:center; border:1px solid rgba(255,255,255,.3)}
+.navbar .hamburger span,.navbar .hamburger::before,.navbar .hamburger::after{content:""; display:block; width:22px; height:2px; background:#fff; margin:5px 0}
+.navbar ul{list-style:none; display:flex; gap:var(--space-2); margin:0; padding:0}
+.navbar a{color:#fff; text-decoration:none; padding:8px 12px; border-radius:8px}
+.navbar a[aria-current="page"], .navbar a:hover{background:rgba(255,255,255,.18)}
+
+.navbar li{position:relative}
+.navbar li ul{position:absolute; top:100%; left:0; min-width:220px; background:#fff; color:var(--color-neutral-900); border:1px solid var(--color-neutral-300); border-radius:10px; box-shadow:var(--shadow-md); padding:8px; display:none; z-index:10}
+.navbar li:hover > ul{display:block}
+.navbar li ul a{color:var(--color-neutral-900); display:block; padding:10px 12px; border-radius:8px}
+.navbar li ul a:hover{background:var(--color-neutral-200)}
+
+main.container{background:#fff; margin:var(--space-2) auto; border-radius:var(--radius); box-shadow:var(--shadow-sm)}
+body > footer{background:var(--color-primary); color:#fff}
+body > footer .container{display:flex; align-items:center; min-height:64px}
+
+
+/* v25 — Centralizar conteúdo textual principal e limitar largura de leitura */
+main.container{
+  text-align: center;
+}
+main.container h1,
+main.container h2,
+main.container p{
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 720px;
+}

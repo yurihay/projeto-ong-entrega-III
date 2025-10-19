@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projetos sociais, voluntariado e como doar.">
+  <title>Instituto Ponte Viva — Projetos Sociais</title>
+  <style>
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+  .skip:focus{position:static;width:auto;height:auto;padding:8px;background:#000;color:#fff;}
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#conteudo" class="skip">Pular para conteúdo principal</a>
+  <header role="banner">
+  <div class="container">
+    <div class="logo-wrap">
+      <img src="imagens/logo.svg" alt="Logotipo do Instituto Ponte Viva" width="120" height="120">
+    </div>
+    <nav aria-label="Navegação principal" class="navbar">
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+  <label for="menu-toggle" class="hamburger" aria-hidden="true"><span></span></label>
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li>
+      <a href="projetos.html">Projetos</a>
+      <ul id="submenu-projetos">
+        <li><a href="projetos.html#proj-educacao">Educação</a></li>
+        <li><a href="projetos.html#proj-saude">Saúde</a></li>
+        <li><a href="projetos.html#proj-emprego">Empregabilidade</a></li>
+      </ul>
+    </li>
+    <li><a href="cadastro.html">Cadastro</a></li>
+  </ul>
+</nav>
+  </div>
+</header>
+
+  <main id="conteudo" class="container" tabindex="-1">
+    <h1>Projetos Sociais</h1>
+    <p>Conheça nossas iniciativas e veja como participar como <strong>voluntário(a)</strong> ou <strong>doador(a)</strong>.</p>
+
+    <section aria-labelledby="lista-projetos" id="lista-projetos">
+      <h2 id="lista-projetos">Lista de Projetos</h2>
+
+      <article aria-labelledby="proj-educacao" class="project-card">
+        <header>
+          <h3 id="proj-educacao">Trilha de Estudos — Reforço e Leitura</h3>
+        </header>
+        <figure class="project-hero">
+          <picture>
+            <source srcset="imagens/projeto_educacao_v15.webp" type="image/webp">
+            <source srcset="imagens/projeto_educacao_v15.png" type="image/png">
+            <img src="imagens/projeto_educacao_v15.png"
+                 alt="Crianças estudando e lendo livros em sala, com prateleiras e materiais escolares"
+                 loading="lazy" width="1200" height="600">
+          </picture>
+          <figcaption>Aprendizagem acolhedora: leitura e reforço escolar.</figcaption>
+        </figure>
+        <p>Aulas de reforço e mediação de leitura para crianças de 7 a 12 anos, com acompanhamento mensal.</p>
+        <p><strong>Como participar:</strong> Voluntários dedicam 2h semanais; doações compram livros e materiais.</p>
+      </article>
+      <article aria-labelledby="proj-saude" class="project-card">
+        <header>
+          <h3 id="proj-saude">Saúde em Movimento — Prevenção</h3>
+        </header>
+
+        <figure class="project-hero">
+          <picture>
+            <source srcset="imagens/saude_v19.webp" type="image/webp">
+            <source srcset="imagens/saude_v19.png" type="image/png">
+            <img src="imagens/saude_v19.png"
+                 alt="Mutirão de saúde em praça pública com aferição de pressão e orientação, em clima solidário"
+                 loading="lazy" width="1200" height="600">
+          </picture>
+          <figcaption>Prevenção e cuidado com apoio de profissionais e voluntários.</figcaption>
+        </figure>
+        <p>Mutirões com aferição de pressão, orientação nutricional e atividades físicas leves em praças.</p>
+        <p><strong>Como participar:</strong> Doações financiam kits de higiene; voluntários atuam na organização das ações.</p>
+      </article>
+      <article aria-labelledby="proj-emprego" class="project-card">
+        <header>
+          <h3 id="proj-emprego">Ponte para o Trabalho — Capacitação</h3>
+        </header>
+
+        <figure class="project-hero">
+          <picture>
+            <source srcset="imagens/empregabilidade_v20.webp" type="image/webp">
+            <source srcset="imagens/empregabilidade_v20.png" type="image/png">
+            <img src="imagens/empregabilidade_v20.png"
+                 alt="Oficina de empregabilidade com jovens e adultos utilizando laptops e tablets para currículo e tecnologia"
+                 loading="lazy" width="1200" height="600">
+          </picture>
+          <figcaption>Capacitação prática: currículo, LinkedIn e tecnologia.</figcaption>
+        </figure>
+        <p>Oficinas de currículo, LinkedIn e noções básicas de tecnologia para jovens e adultos.</p>
+        <p><strong>Como participar:</strong> Voluntários ministram oficinas; doações custeiam bolsas de transporte.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+  <div class=\"container\">
+    <p>&copy; <time datetime="2025">2025</time> Instituto Ponte Viva — Projetos com Transparência.</p>
+    </div>
+</footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

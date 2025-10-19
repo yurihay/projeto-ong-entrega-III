@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de ONG — missão, visão, valores e formas de contato.">
+  <title>Instituto Ponte Viva — Início</title>
+  <style>
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;}
+  .skip:focus{position:static;width:auto;height:auto;padding:8px;background:#000;color:#fff;}
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#conteudo" class="skip">Pular para conteúdo principal</a>
+  <!-- Cabeçalho semântico com navegação principal -->
+  <header role="banner">
+  <div class="container">
+    <div class="logo-wrap">
+      <img src="imagens/logo.svg" alt="Grupo diverso de pessoas unidas ao ar livre, simbolizando comunidade e cooperação" width="120" height="120">
+    </div>
+    <nav aria-label="Navegação principal" class="navbar">
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+  <label for="menu-toggle" class="hamburger" aria-hidden="true"><span></span></label>
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li>
+      <a href="projetos.html">Projetos</a>
+      <ul id="submenu-projetos">
+        <li><a href="projetos.html#proj-educacao">Educação</a></li>
+        <li><a href="projetos.html#proj-saude">Saúde</a></li>
+        <li><a href="projetos.html#proj-emprego">Empregabilidade</a></li>
+      </ul>
+    </li>
+    <li><a href="cadastro.html">Cadastro</a></li>
+  </ul>
+</nav>
+  </div>
+</header>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo" class="container" tabindex="-1">
+    <h1>Instituto Ponte Viva</h1>
+    <p>Bem-vindo(a)! Nossa missão é transformar realidades por meio de projetos sociais de alto impacto.</p>
+
+    <section aria-labelledby="missao">
+      <h2 id="missao">Missão, Visão e Valores</h2>
+      <figure>
+<picture>
+        <source srcset="imagens/missao_banner_v14.png" type="image/webp">
+        <source srcset="imagens/missao_banner_v14.png" type="image/png">
+        <img src="imagens/missao_banner_v14.png" alt="Grupo diverso de pessoas unidas ao ar livre, simbolizando comunidade e cooperação" width="1200" height="600">
+      </picture>
+        <figcaption>Missão, visão e valores do Instituto Ponte Viva.</figcaption>
+      </figure>
+<div class="mission-quote" role="note" aria-label="Mensagem institucional">
+        <p>“Unimos pessoas e propósitos para construir pontes de oportunidade.<br>
+        Acreditamos em um futuro mais justo, sustentável e humano.”</p>
+      </div>
+    </section>
+
+    <aside aria-label="Chamada para ação">
+      <h2>Participe!</h2>
+      <p>Conheça nossos <a href="projetos.html">projetos sociais</a> e saiba como <a href="cadastro.html">se cadastrar</a> como voluntário(a) ou doador(a).</p>
+    </aside>
+  </main>
+
+  <footer role="contentinfo">
+  <div class=\"container\">
+    <p>&copy; <time datetime="2025">2025</time> Instituto Ponte Viva — Transparência e Impacto.</p>
+    </div>
+</footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
